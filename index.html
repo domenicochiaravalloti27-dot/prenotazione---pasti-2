@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prenotazioni pasti – Centro cottura</title>
+<meta name="theme-color" content="#016930">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%BD%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand"><div class="logo" role="img" aria-label="CIRFOOD"></div><h1>Prenotazioni pasti</h1></div><div id="sync" class="chip noprint"></div></header>
+<div class="navwrap"><nav id="nav" aria-label="Sezioni"></nav><nav id="subnav" aria-label="Sottosezioni"></nav></div>
+<div id="view"></div>
+</div>
+<div id="tip"></div>
+<button id="aib" aria-label="Apri l’assistente Claude" title="Assistente Claude"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><g transform="translate(12 12)"><rect x="-1.4" y="-10.5" width="2.8" height="21" rx="1.4"/><rect x="-1.4" y="-10.5" width="2.8" height="21" rx="1.4" transform="rotate(45)"/><rect x="-1.4" y="-10.5" width="2.8" height="21" rx="1.4" transform="rotate(90)"/><rect x="-1.4" y="-10.5" width="2.8" height="21" rx="1.4" transform="rotate(135)"/></g></svg></button>
+<div id="ai" role="dialog" aria-label="Assistente Claude"><div class="ah"><span>Assistente Claude</span><button id="anew">Nuova chat</button><button id="aclose" aria-label="Chiudi">✕</button></div><div id="am"></div><div class="af"><textarea id="ai-in" rows="2" placeholder="Chiedi o inserisci dati…"></textarea><button class="b" id="amic" style="display:none" aria-label="Detta" title="Detta con la voce">🎤</button><button class="b p" id="asend">Invia</button></div></div>
+<div class="toast" id="toast"></div>
+<script src="config.js"></script>
+<script src="assets/js/logo.js"></script>
+<script src="assets/js/platform.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
